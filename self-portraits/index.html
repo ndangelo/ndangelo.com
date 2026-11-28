@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Self-Portraits | Nicholas D’Angelo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<style>
+:root{--orange:#f09f1f;--orange-dark:#ba3e01;--blue:#79b2d4;--blue-dark:#59a2ce;--text:#222;--gray:#999;--line:#ccc;--max:1360px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:105px}
+body{margin:0;background:#fff;color:var(--text);font-family:"Montserrat",sans-serif;font-size:16px;line-height:1.7}
+a{color:var(--orange-dark);text-decoration:none}a:hover{color:var(--blue-dark);text-decoration:underline}
+.site{max-width:var(--max);margin:0 auto;padding:0 clamp(20px,4vw,56px)}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:0}
+.nav{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{font-size:25px;font-weight:400;letter-spacing:0;white-space:nowrap}.logo .first{color:var(--orange)}.logo .last{color:var(--blue);font-weight:400}
+nav{display:flex;align-items:center;gap:clamp(10px,1.8vw,25px)}nav a{display:inline-block;color:#999;font-size:12px;text-transform:none;letter-spacing:0}nav a:hover{color:#222;text-decoration:none}
+.menu-toggle{display:none;background:none;border:0;font:inherit;color:#555}
+.section-title{width:100%;margin:0 0 38px;padding:20px 10px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:left;text-transform:uppercase;letter-spacing:.16rem;font-size:clamp(1.35rem,2.4vw,2rem);font-weight:300;color:var(--orange-dark)}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:40px 24px}
+.work{grid-column:span 4;margin:0;min-width:0}
+.work:nth-child(5n+1){grid-column:span 8}
+.work img{display:block;width:100%;height:auto;max-height:none;aspect-ratio:auto;object-fit:contain;background:transparent;transition:opacity .25s ease}
+.work a{display:block;background:transparent}.work a:hover img{opacity:.86}
+figcaption{padding:10px 2px 0;display:flex;flex-direction:column;gap:1px}
+figcaption span{color:var(--blue-dark);font-size:1rem;font-style:italic;font-weight:500}
+figcaption small{color:var(--gray);font-size:.76rem;letter-spacing:.03em}
+section.info{padding:58px 0 0}
+.info p{max-width:820px;margin:0 auto 20px;color:var(--gray)}
+
+footer{border-top:1px solid var(--line);padding:28px 0 54px;text-align:center;color:#bbb;font-size:.75rem}
+@media(max-width:800px){
+ body{font-size:15px}.site{padding-inline:22px}
+ .nav{min-height:68px;flex-wrap:wrap;padding:12px 0;gap:8px}
+ .logo{font-size:1.65rem}.menu-toggle{display:block;margin-left:auto;font-size:12px}
+ nav{display:none;width:100%;flex-wrap:wrap;padding:8px 0 5px;gap:12px 18px}
+ nav.open{display:flex}nav a{font-size:.78rem;padding:3px 0}
+ .hero{padding-top:26px}.hero-meta{font-size:.7rem}
+ .intro p{font-size:1rem}.grid{gap:30px 14px}
+ .work,.work:nth-child(5n+1){grid-column:span 6}
+ .section-title{font-size:1.4rem;letter-spacing:.12rem}
+}
+@media(max-width:460px){.site{padding-inline:17px}.work,.work:nth-child(5n+1){grid-column:span 12}.intro{margin-block:45px 58px}.hero-meta{gap:10px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+
+
+dialog { width:100%; height:100%; max-width:none; max-height:none; margin:0; border:0; padding:1rem; background:#141312; color:#fff; }
+dialog[open] { display:grid; grid-template-rows:auto minmax(0,1fr) auto; gap:.6rem; }
+dialog::backdrop { background:#141312; }
+.viewer-bar { display:flex; justify-content:center; align-items:center; gap:1rem; }
+#close { justify-self:end; }
+button { font:inherit; color:inherit; background:transparent; border:1px solid #8c8881; padding:.35rem .8rem; cursor:pointer; }
+#full { width:100%; height:100%; object-fit:contain; }
+:focus-visible { outline: 2px solid var(--orange-dark); outline-offset: 4px; }
+
+body:has(dialog[open]) { overflow: hidden; }
+
+nav a, .info p { color: #666; }
+.logo:hover { text-decoration: none; }
+header .nav { max-width: var(--max); margin-inline: auto; }
+main { padding-top: clamp(24px, 5vw, 58px); }
+.work img { background: #fff; }
+footer { margin-top: 58px; color: #666; }
+footer a { margin-inline-start: 1rem; }
+header .menu-toggle[hidden] { display: none; }
+@media (max-width: 800px) { header:has(.menu-toggle[hidden]) nav { display: flex; } html { scroll-padding-top: 145px; } }
+</style>
+</head>
+<body>
+<header><div class="site nav">
+<a class="logo" href="https://nicholasdangelo.com/"><span class="first">nicholas</span>&nbsp;<span class="last">d'angelo</span></a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="page-nav" hidden>menu +</button>
+<nav id="page-nav" aria-label="On this page"><a href="#photographs">photographs</a><a href="#statement">artist statement</a><a href="#bio">bio</a></nav>
+</div></header>
+<main class="site">
+<h1 class="section-title">Self-Portraits</h1>
+<div class="gallery grid" id="photographs" aria-label="Photographs">
+<figure class="work"><a href="images/01-another-find.jpg"><img src="thumbnails/01-another-find.jpg" width="720" height="720" alt="Overlapping gestures in amber light"></a></figure>
+<figure class="work"><a href="images/02-another-blurred-prayer.jpg"><img src="thumbnails/02-another-blurred-prayer.jpg" width="720" height="720" alt="Blurred profile with hands held low"></a></figure>
+<figure class="work"><a href="images/03-begging.jpg"><img src="thumbnails/03-begging.jpg" width="720" height="477" alt="Close-up of a face blurred into golden light"></a></figure>
+<figure class="work"><a href="images/04-blured-prayer.jpg"><img src="thumbnails/04-blured-prayer.jpg" width="720" height="720" loading="lazy" alt="Bowed figure with an open palm extended"></a></figure>
+<figure class="work"><a href="images/05-brilliant.jpg"><img src="thumbnails/05-brilliant.jpg" width="720" height="720" loading="lazy" alt="Overlapping amber profiles and a raised hand"></a></figure>
+<figure class="work"><a href="images/06-cluster-of-action-2.jpg"><img src="thumbnails/06-cluster-of-action-2.jpg" width="720" height="720" loading="lazy" alt="Intersecting arms and shoulders in golden light"></a></figure>
+<figure class="work"><a href="images/07-clutching.jpg"><img src="thumbnails/07-clutching.jpg" width="720" height="720" loading="lazy" alt="Bright hand gripping a shoulder"></a></figure>
+<figure class="work"><a href="images/08-conclave.jpg"><img src="thumbnails/08-conclave.jpg" width="720" height="720" loading="lazy" alt="Three overlapping heads bending forward"></a></figure>
+<figure class="work"><a href="images/09-determined.jpg"><img src="thumbnails/09-determined.jpg" width="720" height="720" loading="lazy" alt="Bowed head above two clenched hands"></a></figure>
+<figure class="work"><a href="images/10-doubled-over-part-3.jpg"><img src="thumbnails/10-doubled-over-part-3.jpg" width="720" height="720" loading="lazy" alt="Figure folded forward with a hand near the face"></a></figure>
+<figure class="work"><a href="images/11-flurry-cropped.jpg"><img src="thumbnails/11-flurry-cropped.jpg" width="720" height="535" loading="lazy" alt="Layered head and hand emerging from shadow"></a></figure>
+<figure class="work"><a href="images/12-hudle-cropped.jpg"><img src="thumbnails/12-hudle-cropped.jpg" width="720" height="535" loading="lazy" alt="Overlapping shoulders and bent arms"></a></figure>
+<figure class="work"><a href="images/13-moving-forward.jpg"><img src="thumbnails/13-moving-forward.jpg" width="720" height="720" loading="lazy" alt="Two profiles separated by darkness"></a></figure>
+<figure class="work"><a href="images/14-over.jpg"><img src="thumbnails/14-over.jpg" width="720" height="720" loading="lazy" alt="A sweeping arm and hand across the chest"></a></figure>
+<figure class="work"><a href="images/15-the-best.jpg"><img src="thumbnails/15-the-best.jpg" width="720" height="477" loading="lazy" alt="Several positions of a head and shoulders overlapping"></a></figure>
+</div>
+<section class="info" id="statement"><h2 class="section-title">Artist Statement</h2>
+<p>My work comes from my personal experiences and emotional struggles. I use art to give these feelings a visual form, pursuing them through movement, gesture, color, and composition. I often work with analog and digital photography, but my approach is rooted in painting and the way an image can be constructed. I orchestrate situations, then allow movement and chance to shape what emerges.</p>
+<p>I am interested in how an image can be visually beautiful and emotionally unsettling at the same time. Strong composition and compelling color matter to me, whether an image feels carefully arranged or rough and unresolved. Blur, distortion, and movement are not simply effects; they are part of the medium through which I work. I want the images to suggest that something is happening, even when the precise nature of that experience remains unclear.</p>
+<p>My work is personal, but I do not expect viewers to share my experiences or interpret the images as I do. I hope they recognize something of the emotion behind the work, or find an emotional response of their own. Above all, I want to make images that are visually interesting and emotionally present, allowing beauty, discomfort, and uncertainty to exist together.</p>
+</section>
+<section class="info" id="bio"><h2 class="section-title">Bio</h2>
+<p>Nicholas D’Angelo is an American artist and photographer whose work explores the relationship between physical movement and psychological experience. Working with photography, performance, and digital manipulation, he transforms gestures and fleeting bodily actions into images that move between representation and abstraction.</p>
+<p>Drawing on his own body as a source of visual material, D’Angelo creates photographs in which motion, fragmentation, and shifts in color and tone evoke states of uncertainty, tension, vulnerability, and transformation. His work considers how images can convey experiences that resist direct expression, allowing the figure to become both a physical presence and a reflection of interior life.</p>
+<p>D’Angelo holds an M.F.A. in Painting and 2D Design from Cranbrook Academy of Art and a B.A. in Studio Art from Montclair State University. His work has been exhibited nationally and internationally, including at Sarah Spurgeon Gallery, T Mari Gallery, IU Kokomo Art Gallery, and Glasgow Gallery of Photography. His honors include an Honorable Mention in the 2024 Chromatic Awards and a 2025 Fine Art Photography Awards nomination.</p>
+</section>
+</main>
+<footer><span>© Nicholas D’Angelo</span><a href="https://nicholasdangelo.com/">Artist portfolio</a></footer>
+<dialog aria-label="Photograph viewer">
+<button id="close" type="button" autofocus>Close</button>
+<img id="full" alt="">
+<div class="viewer-bar">
+<button id="previous" type="button">Previous</button>
+<span id="count" aria-live="polite"></span>
+<button id="next" type="button">Next</button>
+</div>
+</dialog>
+<script>
+const menu = document.querySelector('.menu-toggle');
+const navigation = document.querySelector('#page-nav');
+menu.hidden = false;
+function setMenu(open) {
+  navigation.classList.toggle('open', open);
+  menu.setAttribute('aria-expanded', String(open));
+  menu.textContent = open ? 'menu −' : 'menu +';
+}
+menu.addEventListener('click', () => setMenu(menu.getAttribute('aria-expanded') === 'false'));
+navigation.addEventListener('click', event => {
+  if (event.target.closest('a')) setMenu(false);
+});
+
+const photographs = [...document.querySelectorAll('.gallery a')];
+const viewer = document.querySelector('dialog');
+const full = document.querySelector('#full');
+const count = document.querySelector('#count');
+let current = 0;
+function show(index) {
+  current = (index + photographs.length) % photographs.length;
+  const photograph = photographs[current];
+  full.alt = photograph.querySelector('img').alt;
+  full.src = photograph.href;
+  count.textContent = (current + 1) + ' / ' + photographs.length;
+}
+photographs.forEach((photograph, index) => {
+  photograph.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || !viewer.showModal) return;
+    event.preventDefault();
+    show(index);
+    viewer.showModal();
+  });
+});
+document.querySelector('#close').onclick = () => viewer.close();
+document.querySelector('#previous').onclick = () => show(current - 1);
+document.querySelector('#next').onclick = () => show(current + 1);
+viewer.addEventListener('keydown', event => {
+  if (event.key === 'ArrowLeft') show(current - 1);
+  if (event.key === 'ArrowRight') show(current + 1);
+});
+</script>
+</body>
+</html>
